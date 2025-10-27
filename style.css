@@ -1,0 +1,62 @@
+.carousel-item img{
+    height: 35vh;
+    width: 100vw;
+    object-fit: cover;
+    border-radius: 8px;
+}
+body{
+    margin: 25px;
+    padding: 10px;
+    background-color: #b6ab97;
+}
+h1{
+    text-align: center;
+    color: #3e2723;
+    font-family: 'Amatic SC', cursive;
+    margin-bottom: 20px;
+}
+
+.carousel{
+    margin-bottom: 30px;
+}
+.row{
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 20px;
+
+}
+.card1:hover, .card2:hover, .card3:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    margin-bottom: 2px;
+}
+.card1 .btn-primary{
+    background-color: #6f6561;
+    border: none;
+}
+.card1 .btn-primary:hover{
+    background-color: #3e2723;
+}
+.card2 .btn-primary{
+    background-color: #6f6561;
+    border: none;
+}
+.card2 .btn-primary:hover{
+    background-color: #3e2723;
+}    
+.card3 .btn-primary{
+    background-color: #6f6561;
+    border: none;
+}
+.card3 .btn-primary:hover{
+    background-color: #3e2723;
+}
+
+footer{
+    text-align: center;
+    margin-top: 40px;
+    color: #3e2723;
+    font-family: 'Amatic SC', cursive;
+}
